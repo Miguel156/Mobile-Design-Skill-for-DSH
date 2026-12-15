@@ -31,7 +31,14 @@ Requirements:
 - **DSH** with its default filesystem skill provider enabled.
 - **Git** only if you clone the repository — or copy this folder as a ZIP.
 
-From the root of this project:
+Clone the repository and enter its folder (or use an extracted ZIP copy):
+
+```powershell
+git clone https://github.com/Miguel156/Mobile-Design-Skill-for-DSH.git
+cd Mobile-Design-Skill-for-DSH
+```
+
+Then run the installer from the project root:
 
 ### Windows (PowerShell)
 

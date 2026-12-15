@@ -31,7 +31,14 @@ Requisitos:
 - **DSH** com o provedor padrão de skills em sistema de arquivos habilitado.
 - **Git** apenas para clonar o repositório — ou copie a pasta como ZIP.
 
-A partir da raiz deste projeto:
+Clone o repositório e entre na pasta (ou use uma cópia extraída do ZIP):
+
+```powershell
+git clone https://github.com/Miguel156/Mobile-Design-Skill-for-DSH.git
+cd Mobile-Design-Skill-for-DSH
+```
+
+Depois execute o instalador a partir da raiz do projeto:
 
 ### Windows (PowerShell)
 
