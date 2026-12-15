@@ -1,0 +1,42 @@
+Mobile Design Skill for DSH
+Copyright 2026 Miguel (GitHub: Miguel156)
+
+This repository contains an adaptation for DeepSeek Harness (DSH) of the
+"mobile-design" skill distributed as the "creative-design/mobile-design"
+component on AI Templates:
+
+  Component page: https://www.aitmpl.com/component/skills/creative-design/mobile-design
+  Source repository: https://github.com/davila7/claude-code-templates
+  Component path: cli-tool/components/skills/creative-design/mobile-design
+  Pinned commit: 1deb97c72161528f6b7d84bc5117ae4be2e42735
+
+The original component is distributed under the MIT License (Copyright (c)
+2025 Daniel (San) Ávila). The component directory has no separate license
+file; the repository-root MIT license text at the pinned commit is preserved
+unchanged at upstream/LICENSE.txt and shipped in the payload as LICENSE.txt.
+
+Modifications made for DeepSeek Harness (DSH):
+
+- Removed the Claude Code "allowed-tools" frontmatter field, added the
+  "license" field, and expanded the description with explicit usage triggers
+  and a Portuguese (Brazil) sentence for discovery in pt-BR.
+- Added "Working in DSH" explaining the base directory reported by the DSH
+  skill tool, native tools, absolute-path script invocation, heuristic audit
+  scope, clarifying-question policy and response language.
+- Adapted the audit script usage, its heuristic disclaimer, the reference
+  reading order (core-first, topic-driven), and the clarifying-question policy
+  to inspect the project first and continue with stated assumptions when
+  appropriate.
+- Fixed the heuristic audit script: interactive-only touch-target checks,
+  lineHeight/fontSize ratio comparison, Tab.Screen counting, multiline
+  ScrollView + .map() detection, allowFontScaling opt-out detection, replaced
+  the incorrect lazy: false warning with unmountOnBlur: true, skipped
+  Flutter/Dart files with an explicit counter, and added --help / missing-path
+  handling.
+- Added the DSH adaptation notice to SKILL.md, the dsh/install.py installer,
+  dsh/verify.py offline verification, bilingual documentation (README.md and
+  README.pt-BR.md), and licensing/attribution files (LICENSE and this NOTICE).
+- Preserved all other guidance and all 12 reference files unchanged in the
+  payload, and kept the untouched upstream files in upstream/.
+
+This adaptation is independent and is not endorsed by the original authors.
